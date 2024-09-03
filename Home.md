@@ -3,4 +3,22 @@ Der Auftrag ist simple, wir müssen selber eine Website Planen so wie die Inhalt
 ## Planung
 Die Website habe ich mit Wireframe.cc geplant. Dieses Online Tool erlaubt mir es einfach und unkompliziert ein eigenes Wireframe für meine Website zu bauen. Für das Storyboard habe ich ganz einfach und unkompliziert OneNote benutzt und es mit meinem Stift gezeichnet. Das Video wird den so wie die Bilder mit der Handykamera aufgenommen und in Capcut verarbeitet. Die Bilder werden nicht künstlich bearbeitet und wer auf ihnen zusehen ist, ist auch noch nicht klar.
 
+### Todo
+* Video Planen
+* Video Drehen
+* Video Schneiden
+* Bilder Planen 
+* Bilder Schiessen
+* Wiki vervollständigen
+* Websitetexte schreiben
+* Website Aufbauen 
+* Website stylen
+
+### Wireframe
+![image](https://github.com/user-attachments/assets/16fcd847-75f4-4aeb-9972-4b735f0e855d)
+### Video Planung
+![image](https://github.com/user-attachments/assets/f430b3ca-811e-4bc6-aa90-1bb50f285e1e)
+### Bilder Planung
+![image](https://github.com/user-attachments/assets/4b98742a-a92b-428c-8ad9-872e52037e19)
+
 ***
