@@ -15,7 +15,7 @@ Die Website habe ich mit Wireframe.cc geplant. Dieses Online Tool erlaubt mir es
 * Website stylen
 
 ### Wireframe
-![image](https://github.com/user-attachments/assets/16fcd847-75f4-4aeb-9972-4b735f0e855d)
+[WireframeGetränke.pdf](https://github.com/user-attachments/files/16846728/WireframeGetranke.pdf)
 ### Video Planung
 ![image](https://github.com/user-attachments/assets/f430b3ca-811e-4bc6-aa90-1bb50f285e1e)
 ### Bilder Planung
