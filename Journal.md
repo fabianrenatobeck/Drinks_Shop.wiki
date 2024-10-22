@@ -12,11 +12,11 @@ Ich schreibe das gerade anfangs 3te Stunde und das tue ich weil es dann eher auf
 ## 24.09.2024
 Heute haben wir mit dem Backend angefangen. Wir haben dafür eine unvollständige Vorlage erhalten die wir anhand den angaben auf einem Aufgabenblatt. Ich habe alle aufgaben dies bezüglich gelöst jedoch kam ich noch nicht zum testen mit Postmen. Ehrlich gesagt verstehe ich Posten auch nicht wirklich, auch wen es ziemlich simple sein sollte. Auf jeden fall habe ich mich nicht aufhalten lassen und habe etwas an dem Beispiel Projekt von Herrn Cavuoti rum probiert. ich bin nicht wirklich zu was gekommen und dann waren die stunden schon vorbei.
 
-##01.10.2024
+## 01.10.2024
 Keine Zeit/Unterricht wegen UK
-##08.10.2024
+## 08.10.2024
 Ferien
-##15.10.2024
+## 15.10.2024
 Ferien
-##22.10.2024
+## 22.10.2024
 Hier bin ich wieder nach drei Wochen Pause. Ich musste mich erstmal wieder in alle Dinge reinfuchsen und verstehen wo wir waren und was wie funktioniert hatte. Für das habe ich mein Projekt angeschaut und habe probiert dort etwas rumzubasteln. Ich habe mich dann entschieden aus logistische gründen ein eigenes Projekt in Interllij zu machen und das alte ruhen zu lassen, aus dem einfachen Grund das ich nicht alles verstehe und wen ich es selber mache weis wie wo was in welchem zusammen hang ist. Also habe ich begonnen und habe einen beträchtlichen teil fertigstellen können. Jetzt habe ich irgendein Problem mit der Skalierbarkeit, meine Seiten füllen nicht die Seite und sind verschieden Gross aber mal schauen was ich da tun kann.
