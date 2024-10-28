@@ -22,6 +22,6 @@ Die Website habe ich mit Wireframe.cc geplant. Dieses Online Tool erlaubt mir es
 ![image](https://github.com/user-attachments/assets/f430b3ca-811e-4bc6-aa90-1bb50f285e1e)
 ### Bilder Planung
 ![image](https://github.com/user-attachments/assets/4b98742a-a92b-428c-8ad9-872e52037e19)
-<img width="400" alt="Screenshot 2024-10-28 111945" src="https://github.com/user-attachments/assets/c73d9a05-62e2-4df5-842c-e9dd3dcc750f">
+<img width="650" alt="Screenshot 2024-10-28 111945" src="https://github.com/user-attachments/assets/c73d9a05-62e2-4df5-842c-e9dd3dcc750f">
 
 ***
